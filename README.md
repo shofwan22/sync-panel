@@ -2,6 +2,8 @@
 
 A Web App Integration Sync Panel for a B2B SaaS platform, allowing users to connect external services (like HubSpot, Salesforce, Slack) and handle bidirectional sync conflicts through a transparent and structured review process.
 
+### 🌐 [Live Demo](https://sync-panel.vercel.app/)
+
 ## Features
 
 - **Integrations List**: View connected apps and their sync health.
