@@ -1,0 +1,27 @@
+.toggle {
+  background: transparent;
+  border: 1px solid var(--bg-border);
+  color: var(--text-secondary);
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.toggle:hover {
+  background-color: var(--bg-panel-hover);
+  color: var(--text-primary);
+  border-color: var(--text-muted);
+}
+
+.icon {
+  transition: transform var(--transition-normal);
+}
+
+.toggle:hover .icon {
+  transform: rotate(15deg);
+}
