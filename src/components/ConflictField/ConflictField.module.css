@@ -1,0 +1,134 @@
+.container {
+  background-color: var(--bg-main);
+  border: 1px solid var(--bg-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fieldName {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  background: var(--bg-border);
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.unresolvedBadge {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--status-warning);
+  background-color: var(--status-warning-bg);
+  padding: 4px 10px;
+  border-radius: 9999px;
+  border: 1px solid rgba(234, 179, 8, 0.3);
+}
+
+.comparisonGrid {
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+  position: relative;
+}
+
+.valueCard {
+  flex: 1;
+  background-color: var(--bg-panel);
+  border: 2px solid var(--bg-border);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.valueCard:hover:not(.selected) {
+  border-color: var(--text-muted);
+}
+
+.valueCard.selected {
+  border-color: var(--accent-primary);
+  background-color: rgba(163, 230, 53, 0.05); /* very light lime */
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.radioBtn {
+  accent-color: var(--accent-primary);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.sourceLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.selected .sourceLabel {
+  color: var(--accent-primary);
+}
+
+.valueDisplay {
+  font-size: 15px;
+  color: var(--text-primary);
+  word-break: break-all;
+  padding: 8px 12px;
+  background-color: var(--bg-main);
+  border-radius: var(--radius-sm);
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.highlight {
+  color: var(--status-info);
+  background-color: var(--status-info-bg);
+}
+
+.empty {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+}
+
+.dividerIcon {
+  background: var(--bg-main);
+  border-radius: 50%;
+  padding: 4px;
+}
+
+@media (max-width: 768px) {
+  .comparisonGrid {
+    flex-direction: column;
+  }
+  
+  .divider {
+    transform: rotate(90deg);
+  }
+}
